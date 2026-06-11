@@ -12,3 +12,8 @@ build/
 .idea/
 *.swp
 *~
+supabase/.temp/
+*.jks
+*.keystore
+google-services.json
+key.properties
